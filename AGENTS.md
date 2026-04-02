@@ -31,5 +31,10 @@ Process:
 - Do not drift product scope
 - Do not rebuild the rejected dark design direction
 
+Git (canonical remote):
+- Remote `origin`: https://github.com/CyrusAIDev/RideRationalUi101.git
+- Default branch: `master`
+- After each agent prompt completes: commit any meaningful changes with a clear message, then `git push origin master` (or the current branch). Do not push secrets or `.env` (only `.env.example` is tracked).
+
 Goal:
 Build a premium, conversion-focused, studio-quality frontend for RideRational.
