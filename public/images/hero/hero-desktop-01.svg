@@ -1,9 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Hero placeholder desktop">
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Editorial automotive hero desktop">
   <defs>
-    <linearGradient id="h" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#faf6ef"/>
-      <stop offset="100%" stop-color="#ebe4d8"/>
+    <linearGradient id="hd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="45%" stop-color="#f3ebe0"/>
+      <stop offset="100%" stop-color="#e8dcc8"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="100%" height="100%" fill="url(#h)"/>
+  <rect width="100%" height="100%" fill="url(#hd)"/>
+  <path d="M0 520 Q480 380 960 460 T1920 400 V1080 H0 Z" fill="url(#shine)" opacity="0.35"/>
+  <ellipse cx="1380" cy="420" rx="380" ry="120" fill="#c9a227" opacity="0.08" transform="rotate(-8 1380 420)"/>
+  <path d="M280 680 Q520 600 760 640 T1240 600 Q1480 560 1680 620 L1920 680 V1080 H280 Z" fill="#1a1f2e" opacity="0.06"/>
+  <path d="M420 720 Q700 640 980 700 T1540 660" stroke="#c9a227" stroke-width="3" fill="none" opacity="0.25" stroke-linecap="round"/>
 </svg>

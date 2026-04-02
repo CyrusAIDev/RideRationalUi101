@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Sweet-spot used  mobile">
+  <defs>
+    <linearGradient id="swm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf6ef"/>
+      <stop offset="100%" stop-color="#e5ddd0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#swm)"/>
+  <ellipse cx="400" cy="420" rx="220" ry="80" fill="#c9a227" opacity="0.11"/>
+  <path d="M100 560 Q400 460 700 560 L700 640 L100 640 Z" fill="#1a1f2e" opacity="0.06"/>
+</svg>

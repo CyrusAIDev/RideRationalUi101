@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Typical default choice  mobile">
+  <defs>
+    <linearGradient id="bm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ece8e2"/>
+      <stop offset="100%" stop-color="#dcd6d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bm)"/>
+  <rect x="100" y="380" width="600" height="200" rx="10" fill="#b8b3ad" opacity="0.35"/>
+</svg>

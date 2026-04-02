@@ -13,16 +13,16 @@ export interface BuildProgress {
 }
 
 export const buildProgress: BuildProgress = {
-  overallPercent: 25,
-  currentMilestone: "Phase 2 — Frontend foundation shipped (Next.js, routes, mock mode, API shell, founder progress)",
-  nextMilestone: "Phase 3 — Premium landing page",
+  overallPercent: 45,
+  currentMilestone: "Phase 3 — Premium image-led landing page shipped (10 sections, desktop/mobile slots, motion)",
+  nextMilestone: "Phase 4 — Discovery flow + teaser value page",
   whatToTestNext: [
     "Run npm run qa — lint, typecheck, and build should pass",
-    "Visit / — bright placeholder hero + separate desktop/mobile image slots",
-    "Resize viewport — hero SVG crops swap at md breakpoint",
-    "Spot-check /discovery, /signup, /account, /founder/progress",
+    "Visit / — hero overlay, trust strip, how it works, sweet-spot, contrast, categories, teaser CTA, FAQ, trial, final CTA",
+    "Resize viewport — hero and category slots swap at md breakpoint; scan motion on scroll",
+    "Confirm CTAs route to /discovery and /signup; footer shows API mode",
   ],
   qaCommands: ["npm run lint", "npm run typecheck", "npm run build"] as const,
   founderNote:
-    "Foundation is intentionally calm and copy-light. Landing comes next — optimize for desire, trust, and one clear CTA hierarchy.",
+    "Landing is bright, concise, and image-led — swap SVG slots for photography when assets are ready without changing layout contracts.",
 };

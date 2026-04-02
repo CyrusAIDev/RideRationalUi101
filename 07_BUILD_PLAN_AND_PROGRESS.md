@@ -12,10 +12,10 @@ Create docs and strategic foundation. **Done.**
 
 Scaffold clean Next.js frontend foundation with:
 
-- theme system **— in progress (warm tokens + Fraunces/Geist in `app/globals.css` + `app/layout.tsx`)**
+- theme system **— warm tokens + Fraunces/Geist in `app/globals.css` + `app/layout.tsx`**
 - mock data **— `lib/mock`, default `NEXT_PUBLIC_API_MODE=mock`**
 - route structure **— route groups + placeholders (see below)**
-- asset slots **— `public/images/*`, `ResponsiveImageSlot`, hero SVG placeholders**
+- asset slots **— `public/images/*`, `ResponsiveImageSlot`, hero/editorial/contrast/category SVG placeholders**
 - API client shell **— `lib/api/client.ts` (throws in mock mode; live requires base URL)**
 - progress tracking **— `lib/build-progress.ts` + `/founder/progress`**
 
@@ -23,7 +23,7 @@ Scaffold clean Next.js frontend foundation with:
 
 | Path | Group | Notes |
 |------|--------|--------|
-| `/` | `(landing)` | Placeholder home — full landing in Phase 3 |
+| `/` | `(landing)` | Premium landing — hero, trust, how it works, sweet-spot, contrast, categories, teaser CTA, FAQ, trial, footer |
 | `/discovery` | `(discovery)` | Discovery flow placeholder |
 | `/signup`, `/login` | `(auth)` | Auth placeholders |
 | `/account`, `/settings` | `(account)` | Lightweight account/settings — no dashboard |
@@ -36,7 +36,7 @@ From repo root: `npm run qa` (lint + `tsc --noEmit` + `next build`). Update `lib
 
 ## Phase 3
 
-Build premium landing page.
+Build premium landing page. **Done —** see `app/(landing)/page.tsx`, `app/components/landing/*`, `lib/landing/assets.ts`.
 
 ## Phase 4
 
